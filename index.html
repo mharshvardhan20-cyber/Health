@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediCare Connect — Healthcare Support Platform</title>
+  <meta name="description" content="MediCare Connect: A free healthcare support platform by HealthBridge NGO. Register as a patient, volunteer, or get in touch. AI-powered FAQ chatbot available 24/7." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAV ── -->
+  <nav class="nav" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-brand" id="nav-logo">
+        <div class="brand-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z" fill="currentColor" opacity="0.3"/>
+            <path d="M13 7h-2v2h2V7zm0 4h-2v6h2v-6z" fill="currentColor"/>
+            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/>
+          </svg>
+        </div>
+        <span class="brand-text">MediCare<span class="brand-accent">Connect</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero" class="nav-link">Home</a></li>
+        <li><a href="#forms-section" class="nav-link">Register</a></li>
+        <li><a href="#stats-section" class="nav-link">Impact</a></li>
+        <li><a href="#about-section" class="nav-link">About</a></li>
+      </ul>
+      <button class="nav-cta" id="nav-cta-btn" onclick="document.getElementById('forms-section').scrollIntoView({behavior:'smooth'})">
+        Get Support
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-orbs">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="hero-grid"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span>Free Healthcare Support — HealthBridge NGO</span>
+      </div>
+      <h1 class="hero-title">
+        Compassionate Care,<br />
+        <span class="gradient-text">Connected to You</span>
+      </h1>
+      <p class="hero-subtitle">
+        A free platform connecting patients with medical volunteers, care resources, 
+        and community support. Powered by people, guided by purpose.
+      </p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" id="hero-patient-btn" onclick="openTab('patient')">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 12c2.7 0 5-2.3 5-5s-2.3-5-5-5-5 2.3-5 5 2.3 5 5 5zm0 2c-3.3 0-10 1.7-10 5v2h20v-2c0-3.3-6.7-5-10-5z" fill="currentColor"/></svg>
+          Patient Support
+        </button>
+        <button class="btn btn-secondary" id="hero-volunteer-btn" onclick="openTab('volunteer')">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="currentColor"/></svg>
+          Volunteer Now
+        </button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-pill"><span class="stat-num" data-target="12400">0</span><span class="stat-lbl">Patients Helped</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat-pill"><span class="stat-num" data-target="840">0</span><span class="stat-lbl">Volunteers</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat-pill"><span class="stat-num" data-target="47">0</span><span class="stat-lbl">Partner Clinics</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ── STATS BAND ── -->
+  <section class="stats-band" id="stats-section">
+    <div class="container stats-grid">
+      <div class="stats-card">
+        <div class="stats-icon stats-icon--teal">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20A10 10 0 0 0 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+        </div>
+        <h3>24/7 AI Chatbot</h3>
+        <p>Instant answers to your healthcare questions, any time of day.</p>
+      </div>
+      <div class="stats-card">
+        <div class="stats-icon stats-icon--purple">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm-7 14H7v-2h5v2zm5-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+        </div>
+        <h3>Smart Auto-Summary</h3>
+        <p>Your form data auto-generates a care report sent to your inbox.</p>
+      </div>
+      <div class="stats-card">
+        <div class="stats-icon stats-icon--green">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17 12h-5v5h5v-5zM16 1v2H8V1H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-1V1h-2zm3 18H5V8h14v11z"/></svg>
+        </div>
+        <h3>Volunteer Matching</h3>
+        <p>Intelligent skill-to-need matching for medical professionals.</p>
+      </div>
+      <div class="stats-card">
+        <div class="stats-icon stats-icon--orange">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg>
+        </div>
+        <h3>Private & Secure</h3>
+        <p>HIPAA-aligned data practices. Your health info stays protected.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FORMS SECTION ── -->
+  <section class="forms-section" id="forms-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get Involved</span>
+        <h2 class="section-title">How Can We Help You?</h2>
+        <p class="section-sub">Choose the option that best matches your needs. All submissions are reviewed within 24 hours.</p>
+      </div>
+
+      <!-- Tab Switcher -->
+      <div class="tab-switcher" id="tab-switcher">
+        <button class="tab-btn active" id="tab-patient" onclick="openTab('patient')">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.7 0 5-2.3 5-5s-2.3-5-5-5-5 2.3-5 5 2.3 5 5 5zm0 2c-3.3 0-10 1.7-10 5v2h20v-2c0-3.3-6.7-5-10-5z"/></svg>
+          Patient Support
+        </button>
+        <button class="tab-btn" id="tab-volunteer" onclick="openTab('volunteer')">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          Volunteer Registration
+        </button>
+        <button class="tab-btn" id="tab-contact" onclick="openTab('contact')">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          Contact Us
+        </button>
+      </div>
+
+      <!-- Form Cards Container -->
+      <div class="forms-container">
+
+        <!-- PATIENT SUPPORT FORM -->
+        <div class="form-card active" id="form-patient">
+          <div class="form-card-header">
+            <div class="form-card-icon">🏥</div>
+            <div>
+              <h3>Patient Support Request</h3>
+              <p>Tell us about your healthcare needs and we'll connect you with the right resources.</p>
+            </div>
+          </div>
+          <form id="patient-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="p-fname">First Name *</label>
+                <input type="text" id="p-fname" name="fname" placeholder="e.g. Priya" required />
+                <span class="field-error" id="p-fname-err"></span>
+              </div>
+              <div class="form-group">
+                <label for="p-lname">Last Name *</label>
+                <input type="text" id="p-lname" name="lname" placeholder="e.g. Sharma" required />
+                <span class="field-error" id="p-lname-err"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="p-age">Age *</label>
+                <input type="number" id="p-age" name="age" min="1" max="120" placeholder="e.g. 34" required />
+                <span class="field-error" id="p-age-err"></span>
+              </div>
+              <div class="form-group">
+                <label for="p-gender">Gender</label>
+                <select id="p-gender" name="gender">
+                  <option value="">Select gender</option>
+                  <option>Male</option>
+                  <option>Female</option>
+                  <option>Non-binary</option>
+                  <option>Prefer not to say</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="p-email">Email Address *</label>
+                <input type="email" id="p-email" name="email" placeholder="you@example.com" required />
+                <span class="field-error" id="p-email-err"></span>
+              </div>
+              <div class="form-group">
+                <label for="p-phone">Phone Number</label>
+                <input type="tel" id="p-phone" name="phone" placeholder="+91 98765 43210" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="p-support-type">Type of Support Needed *</label>
+              <select id="p-support-type" name="supportType" required>
+                <option value="">Select support type...</option>
+                <option>General Medical Consultation</option>
+                <option>Mental Health Support</option>
+                <option>Chronic Disease Management</option>
+                <option>Post-Surgery Recovery</option>
+                <option>Medication Assistance</option>
+                <option>Home Healthcare</option>
+                <option>Other</option>
+              </select>
+              <span class="field-error" id="p-support-err"></span>
+            </div>
+            <div class="form-group">
+              <label for="p-condition">Briefly describe your condition or concern *</label>
+              <textarea id="p-condition" name="condition" rows="4" placeholder="Please describe your symptoms, concerns, or what kind of help you're looking for..." required></textarea>
+              <span class="field-error" id="p-condition-err"></span>
+            </div>
+            <div class="form-group">
+              <label for="p-urgency">Urgency Level</label>
+              <div class="urgency-selector" id="urgency-selector">
+                <button type="button" class="urgency-btn" data-val="low" onclick="selectUrgency('low')">🟢 Low</button>
+                <button type="button" class="urgency-btn active" data-val="medium" onclick="selectUrgency('medium')">🟡 Medium</button>
+                <button type="button" class="urgency-btn" data-val="high" onclick="selectUrgency('high')">🔴 High / Urgent</button>
+              </div>
+              <input type="hidden" id="p-urgency" name="urgency" value="medium" />
+            </div>
+            <div class="form-group consent-group">
+              <label class="checkbox-label">
+                <input type="checkbox" id="p-consent" name="consent" required />
+                <span class="custom-checkbox"></span>
+                <span>I agree to the <a href="#" onclick="return false">Privacy Policy</a> and consent to data processing for support matching.</span>
+              </label>
+              <span class="field-error" id="p-consent-err"></span>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-full" id="patient-submit-btn">
+                <span class="btn-text">Submit Support Request</span>
+                <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- VOLUNTEER REGISTRATION FORM -->
+        <div class="form-card" id="form-volunteer">
+          <div class="form-card-header">
+            <div class="form-card-icon">💚</div>
+            <div>
+              <h3>Volunteer Registration</h3>
+              <p>Join our network of compassionate healthcare professionals and community workers.</p>
+            </div>
+          </div>
+          <form id="volunteer-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="v-fname">First Name *</label>
+                <input type="text" id="v-fname" name="fname" placeholder="e.g. Arjun" required />
+                <span class="field-error" id="v-fname-err"></span>
+              </div>
+              <div class="form-group">
+                <label for="v-lname">Last Name *</label>
+                <input type="text" id="v-lname" name="lname" placeholder="e.g. Mehta" required />
+                <span class="field-error" id="v-lname-err"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="v-email">Email Address *</label>
+                <input type="email" id="v-email" name="email" placeholder="you@example.com" required />
+                <span class="field-error" id="v-email-err"></span>
+              </div>
+              <div class="form-group">
+                <label for="v-phone">Phone Number *</label>
+                <input type="tel" id="v-phone" name="phone" placeholder="+91 98765 43210" required />
+                <span class="field-error" id="v-phone-err"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="v-profession">Profession / Specialty *</label>
+                <select id="v-profession" name="profession" required>
+                  <option value="">Select profession...</option>
+                  <option>General Physician (MBBS)</option>
+                  <option>Specialist Doctor</option>
+                  <option>Registered Nurse</option>
+                  <option>Pharmacist</option>
+                  <option>Physiotherapist</option>
+                  <option>Psychologist / Counselor</option>
+                  <option>Medical Student</option>
+                  <option>Community Health Worker</option>
+                  <option>Other Healthcare Professional</option>
+                </select>
+                <span class="field-error" id="v-profession-err"></span>
+              </div>
+              <div class="form-group">
+                <label for="v-experience">Years of Experience</label>
+                <input type="number" id="v-experience" name="experience" min="0" max="60" placeholder="e.g. 5" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Availability *</label>
+              <div class="availability-grid" id="availability-grid">
+                <label class="avail-chip"><input type="checkbox" value="weekday-morning" /><span>Weekday Mornings</span></label>
+                <label class="avail-chip"><input type="checkbox" value="weekday-afternoon" /><span>Weekday Afternoons</span></label>
+                <label class="avail-chip"><input type="checkbox" value="weekday-evening" /><span>Weekday Evenings</span></label>
+                <label class="avail-chip"><input type="checkbox" value="weekends" /><span>Weekends</span></label>
+                <label class="avail-chip"><input type="checkbox" value="on-call" /><span>On-Call / Flexible</span></label>
+              </div>
+              <span class="field-error" id="v-avail-err"></span>
+            </div>
+            <div class="form-group">
+              <label for="v-location">City / Location *</label>
+              <input type="text" id="v-location" name="location" placeholder="e.g. Mumbai, Maharashtra" required />
+              <span class="field-error" id="v-location-err"></span>
+            </div>
+            <div class="form-group">
+              <label for="v-motivation">Why do you want to volunteer? (Optional)</label>
+              <textarea id="v-motivation" name="motivation" rows="3" placeholder="Share your motivation for joining MediCare Connect..."></textarea>
+            </div>
+            <div class="form-group consent-group">
+              <label class="checkbox-label">
+                <input type="checkbox" id="v-consent" name="consent" required />
+                <span class="custom-checkbox"></span>
+                <span>I confirm my information is accurate and agree to the <a href="#" onclick="return false">Volunteer Terms</a>.</span>
+              </label>
+              <span class="field-error" id="v-consent-err"></span>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-full" id="volunteer-submit-btn">
+                <span class="btn-text">Register as Volunteer</span>
+                <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- CONTACT FORM -->
+        <div class="form-card" id="form-contact">
+          <div class="form-card-header">
+            <div class="form-card-icon">✉️</div>
+            <div>
+              <h3>Contact HealthBridge NGO</h3>
+              <p>Questions, partnerships, media inquiries — we'd love to hear from you.</p>
+            </div>
+          </div>
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="c-name">Full Name *</label>
+                <input type="text" id="c-name" name="name" placeholder="Your full name" required />
+                <span class="field-error" id="c-name-err"></span>
+              </div>
+              <div class="form-group">
+                <label for="c-email">Email Address *</label>
+                <input type="email" id="c-email" name="email" placeholder="you@example.com" required />
+                <span class="field-error" id="c-email-err"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="c-subject">Subject *</label>
+              <select id="c-subject" name="subject" required>
+                <option value="">Select a subject...</option>
+                <option>General Inquiry</option>
+                <option>Partnership Proposal</option>
+                <option>Donation / Funding</option>
+                <option>Media / Press</option>
+                <option>Feedback</option>
+                <option>Technical Support</option>
+              </select>
+              <span class="field-error" id="c-subject-err"></span>
+            </div>
+            <div class="form-group">
+              <label for="c-message">Your Message *</label>
+              <textarea id="c-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+              <span class="field-error" id="c-message-err"></span>
+            </div>
+            <div class="form-group consent-group">
+              <label class="checkbox-label">
+                <input type="checkbox" id="c-consent" name="consent" required />
+                <span class="custom-checkbox"></span>
+                <span>I agree to be contacted by HealthBridge NGO via email.</span>
+              </label>
+              <span class="field-error" id="c-consent-err"></span>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-full" id="contact-submit-btn">
+                <span class="btn-text">Send Message</span>
+                <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div><!-- end forms-container -->
+    </div>
+  </section>
+
+  <!-- ── SUCCESS MODAL ── -->
+  <div class="modal-overlay" id="success-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card" id="modal-card">
+      <div class="modal-icon">✅</div>
+      <h2 id="modal-title">Submission Received!</h2>
+      <p id="modal-message">Thank you! Your request has been processed.</p>
+      <div class="modal-summary" id="modal-summary"></div>
+      <div class="ai-badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16zm-1-5h2v2h-2zm0-8h2v6h-2z"/></svg>
+        AI Auto-Summary generated & confirmation email sent
+      </div>
+      <button class="btn btn-primary" id="modal-close-btn" onclick="closeModal()">Done</button>
+    </div>
+  </div>
+
+  <!-- ── ABOUT SECTION ── -->
+  <section class="about-section" id="about-section">
+    <div class="container about-inner">
+      <div class="about-text">
+        <span class="section-tag">Our Story</span>
+        <h2 class="section-title">Technology Serving Humanity</h2>
+        <p>HealthBridge NGO was founded in 2018 with a single mission: remove the distance between people who need care and those who can give it. Today, our AI-assisted platform connects patients with verified medical volunteers across 12 states in India.</p>
+        <p>Our chatbot handles over <strong>3,000 FAQ queries per month</strong>, reducing wait times and letting our volunteers focus on complex, human-centered care.</p>
+        <div class="about-badges">
+          <span class="badge">🏆 GuideStar Platinum</span>
+          <span class="badge">🔒 ISO 27001 Certified</span>
+          <span class="badge">🤝 WHO Affiliated Partner</span>
+        </div>
+      </div>
+      <div class="about-visual">
+        <div class="visual-card vc-1">
+          <div class="vc-icon">🧠</div>
+          <div>
+            <strong>AI-Powered FAQ Bot</strong>
+            <small>Answers 200+ health questions 24/7</small>
+          </div>
+        </div>
+        <div class="visual-card vc-2">
+          <div class="vc-icon">📊</div>
+          <div>
+            <strong>Smart Data Summaries</strong>
+            <small>Auto-generates care reports on submission</small>
+          </div>
+        </div>
+        <div class="visual-card vc-3">
+          <div class="vc-icon">🗺️</div>
+          <div>
+            <strong>Geo-Based Matching</strong>
+            <small>Connects patients to nearby volunteers</small>
+          </div>
+        </div>
+        <div class="visual-card vc-4">
+          <div class="vc-icon">📱</div>
+          <div>
+            <strong>SMS Alerts</strong>
+            <small>Appointment & follow-up reminders</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="nav-brand">
+          <div class="brand-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M13 7h-2v2h2V7zm0 4h-2v6h2v-6z" fill="currentColor"/></svg>
+          </div>
+          <span class="brand-text">MediCare<span class="brand-accent">Connect</span></span>
+        </div>
+        <p>A free healthcare support platform by HealthBridge NGO. Serving communities since 2018.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="#forms-section">Patient Support</a>
+        <a href="#forms-section" onclick="openTab('volunteer')">Volunteer</a>
+        <a href="#about-section">About</a>
+        <a href="#" onclick="return false">Privacy Policy</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>📧 mharshvardhan20@gmail.com</p>
+        <p>📞 +91 7388917730</p>
+        <p>📍 Varanasi, India</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 HealthBridge NGO · MediCare Connect. Made with ❤️ by humans, for communities in need.</p>
+    </div>
+  </footer>
+
+  <!-- ── AI CHATBOT WIDGET ── -->
+  <div class="chatbot-container" id="chatbot-container">
+    <div class="chatbot-window" id="chatbot-window" aria-live="polite">
+      <div class="chatbot-header">
+        <div class="chatbot-avatar">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20A10 10 0 0 0 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+        </div>
+        <div class="chatbot-header-text">
+          <strong>Aria</strong>
+          <small>HealthBridge AI Assistant</small>
+        </div>
+        <div class="chatbot-status">
+          <span class="status-dot"></span>
+          <span>Online</span>
+        </div>
+        <button class="chatbot-close" id="chatbot-close-btn" onclick="toggleChat()" aria-label="Close chatbot">✕</button>
+      </div>
+      <div class="chatbot-messages" id="chatbot-messages">
+        <div class="chat-msg bot">
+          <div class="chat-bubble">
+            👋 Hi! I'm <strong>Aria</strong>, your HealthBridge AI assistant. I can answer common healthcare questions. How can I help you today?
+          </div>
+        </div>
+        <div class="chat-suggestions" id="chat-suggestions">
+          <button class="suggestion-btn" onclick="askSuggestion('What services does HealthBridge offer?')">What services do you offer?</button>
+          <button class="suggestion-btn" onclick="askSuggestion('How do I register as a volunteer?')">How to volunteer?</button>
+          <button class="suggestion-btn" onclick="askSuggestion('Is the service free?')">Is it free?</button>
+          <button class="suggestion-btn" onclick="askSuggestion('How quickly will I get help?')">Response time?</button>
+        </div>
+      </div>
+      <div class="chatbot-input-bar">
+        <input type="text" id="chatbot-input" placeholder="Ask a health question..." aria-label="Chat input" onkeydown="if(event.key==='Enter') sendChat()" />
+        <button class="chatbot-send" id="chatbot-send-btn" onclick="sendChat()" aria-label="Send">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+        </button>
+      </div>
+    </div>
+    <button class="chatbot-toggle" id="chatbot-toggle" onclick="toggleChat()" aria-label="Open chatbot">
+      <div class="chatbot-icon-wrap">
+        <svg class="icon-chat" width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H5.17L4 17.17V4h16v12z"/></svg>
+        <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+      </div>
+      <span class="chat-badge" id="chat-badge">1</span>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
